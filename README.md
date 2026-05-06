@@ -71,9 +71,9 @@ Computer Vision System
 
 | Component | Role |
 |---|---|
-| 📷 IP Camera | Captures cabin frames via RTSP stream |
-| 🖥️ Computer (NVIDIA GPU) | Runs all inference and processing |
-| 📺 Monitor / TV | Displays real-time results on the shop floor |
+|  IP Camera | Captures cabin frames via RTSP stream |
+|  Computer (NVIDIA GPU) | Runs all inference and processing |
+|  Monitor / TV | Displays real-time results on the shop floor |
 
 ---
 
